@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db.bak*
+*.log
+data/
+干净候选池.txt
+LLM*.txt
+pending_*.txt
+清洗验证结果.txt
+.venv/

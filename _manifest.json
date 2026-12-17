@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "id": "local.eddy.alias",
+  "version": "0.1.0",
+  "name": "群聊别名映射",
+  "description": "通过结构化证据累积学习群聊中外号/简称/拼音缩写到真实 QQ 号的映射；LLM 只投票不定案，误判可撤销可审计，支持名片冲突拦截与跨群迁移。",
+  "author": {
+    "name": "Eddy_R",
+    "url": "https://github.com/RWRkeV9S"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/RWRkeV9S/maibot-alias-plugin"
+  },
+  "host_application": {
+    "min_version": "1.2.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.0.0",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [],
+  "capabilities": [
+    "send.text"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "supported_locales": ["zh-CN"]
+  },
+  "plugin_type": "tool"
+}
